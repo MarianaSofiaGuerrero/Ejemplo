@@ -1,5 +1,5 @@
 package co.edu.poli.semana6.vista;
- import co.edu.poli.semana6.vista.*;
+
 
 
 public class Principal {
